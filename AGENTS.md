@@ -73,6 +73,8 @@ You need Bun, Node 24.16 or newer, and Docker (on Windows: Docker inside WSL). R
 10. Add a feature when two people ask for it.
 11. Depend on standards, not vendors. Changing a provider changes settings, not code.
 12. Leave work so the next person can pick it up without asking you.
+13. Ban unnecesarry comments, Comments must be explain only how and why.
+14. Code is cheap. Code is liability, not productivity. Think broadly, build deliberately, write less.
 
 ## Making a change
 
